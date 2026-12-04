@@ -1,0 +1,9 @@
+# Secrets and runtime data
+config.local.php
+data/*
+!data/.gitkeep
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.log
+.DS_Store
